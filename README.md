@@ -1,0 +1,1 @@
+Employee Churn Prediction is a machine learning-based system that predicts whether an employee is likely to leave a company. The system analyzes employee data such as age, salary, job satisfaction, and years at the company to identify patterns related to employee turnover. Using algorithms from Machine Learning implemented in Python with libraries
